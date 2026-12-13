@@ -1,0 +1,36 @@
+﻿# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset mentah berukuran besar
+data/raw/
+
+# File arsip dataset
+*.zip
+
+# Temporary and log files
+*.log
+logs/
+tmp/
+temp/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git
+.git/
+
+# Dokumen UAS yang tidak diunggah
+UAS_ABD (1).pdf
+*.crc
+_SUCCESS

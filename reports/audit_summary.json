@@ -1,0 +1,34 @@
+{
+    "dataset": "Grocery Sales Database",
+    "source": "https://www.kaggle.com/datasets/andrexibiza/grocery-sales-dataset",
+    "license": "CC0-1.0",
+    "tables": {
+        "categories": 11,
+        "cities": 96,
+        "countries": 206,
+        "customers": 98759,
+        "employees": 23,
+        "products": 452,
+        "sales": 6758125
+    },
+    "sales_quality": {
+        "duplicate_sales_id": 0,
+        "missing_sales_date": 67526,
+        "totalprice_nonzero": 0,
+        "quantity_min": 1,
+        "quantity_max": 25,
+        "discount_values": [
+            0.0,
+            0.1,
+            0.2
+        ],
+        "sales_date_min": "2018-01-01",
+        "sales_date_max": "2018-05-09"
+    },
+    "cleaning_rules": {
+        "totalprice": "Retain original; exclude from revenue analysis",
+        "estimated_revenue": "Quantity * ProductPrice * (1 - Discount)",
+        "missing_sales_date": "Retain; exclude only from time-based analysis",
+        "duplicate_sales_id": "No duplicates detected"
+    }
+}
