@@ -388,7 +388,10 @@ docker compose exec namenode hdfs dfs -ls /grocery/analytics
 
 ## Author
 
-**Nafila Hanum**
+Berlianti Debby Maharani (23031554006)
+Nafila Hanum Al Hasaniy (23031554109)
+Siti Muftiah Ummatun (23031554162)
+Nurma Aulia Azizah (23031554183)
 
 Project: Grocery Big Data Analytics  
 Course: Analisis Big Data  
