@@ -396,7 +396,3 @@ Nurma Aulia Azizah (23031554183)
 Project: Grocery Big Data Analytics  
 Course: Analisis Big Data  
 Project Type: UAS
-
-## License
-
-Dataset yang digunakan berasal dari Kaggle dengan lisensi CC0-1.0. Lisensi dataset tidak otomatis menjadi lisensi untuk seluruh kode dan dokumentasi dalam repository ini.
